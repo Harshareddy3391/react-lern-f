@@ -1,17 +1,11 @@
-import React  from 'react';
-import ReactDOM from 'react-dom/client';
-import App from "./App";
+ import React from "react";
+ import ReactDom from "react-dom/client";
+ import {Todolist} from "./usestate-practie/to-do";
 
- 
- 
- 
+ const rotrender=ReactDom.createRoot(document.getElementById('root'));
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
-    <section>
-    <App/>
-    </section>
- 
-);
-
- 
+ rotrender.render(
+    <div>
+        <Todolist/>
+        </div>
+ );
